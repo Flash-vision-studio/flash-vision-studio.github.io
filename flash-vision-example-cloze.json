@@ -1,0 +1,38 @@
+[
+  {
+    "id": "flash-vision-example-cloze-molarity",
+    "question": "The amount of solute in moles divided by the solution volume in liters gives its {{molarity}}.",
+    "explanation": "Dissolving 0.20 mol of a solute in a final volume of 1.0 L produces a 0.20 M solution.",
+    "chapter": "General Chemistry",
+    "topic": "Solutions",
+    "subtopic": "Molarity",
+    "difficulty": "Foundational",
+    "highYield": false,
+    "type": "cloze",
+    "subject": "Cloze Examples"
+  },
+  {
+    "id": "flash-vision-example-cloze-redox",
+    "question": "Loss of electrons is {{oxidation}}. Gain of electrons is {{reduction}}.",
+    "explanation": "If a magnesium atom gives two electrons to a copper ion, magnesium is oxidized and the copper ion is reduced.",
+    "chapter": "General Chemistry",
+    "topic": "Electron transfer",
+    "subtopic": "Redox vocabulary",
+    "difficulty": "Foundational",
+    "highYield": false,
+    "type": "cloze",
+    "subject": "Cloze Examples"
+  },
+  {
+    "id": "flash-vision-example-cloze-particles",
+    "question": "The charge of a proton is {{positive}}, the charge of a neutron is {{zero}}, and the charge of an electron is {{negative}}.",
+    "explanation": "A proton and an electron have opposite charges of equal magnitude. A neutron is electrically neutral.",
+    "chapter": "General Chemistry",
+    "topic": "Atomic structure",
+    "subtopic": "Particle charges",
+    "difficulty": "Foundational",
+    "highYield": false,
+    "type": "cloze",
+    "subject": "Cloze Examples"
+  }
+]

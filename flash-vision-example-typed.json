@@ -1,0 +1,46 @@
+[
+  {
+    "id": "flash-vision-example-typed-solute",
+    "question": "What is the name for a substance dissolved in a solvent?",
+    "explanation": "In salt water, salt is the solute. Water is the solvent that dissolves it.",
+    "chapter": "General Chemistry",
+    "topic": "Solutions",
+    "subtopic": "Solutes and solvents",
+    "difficulty": "Foundational",
+    "highYield": false,
+    "answer": "solute",
+    "type": "typed",
+    "subject": "Typed Answer Examples"
+  },
+  {
+    "id": "flash-vision-example-typed-sublimation",
+    "question": "Name the phase change in which a solid becomes a gas directly.",
+    "explanation": "Dry ice illustrates sublimation when solid carbon dioxide becomes carbon dioxide gas.",
+    "chapter": "General Chemistry",
+    "topic": "Matter",
+    "subtopic": "Changes of state",
+    "difficulty": "Foundational",
+    "highYield": false,
+    "answer": "sublimation",
+    "type": "typed",
+    "subject": "Typed Answer Examples"
+  },
+  {
+    "id": "flash-vision-example-typed-chloride",
+    "question": "Enter the name or charged symbol of the ion formed when a neutral chlorine atom gains one electron.",
+    "explanation": "The atom gains one negative charge. This anion is chloride, written Cl⁻.",
+    "chapter": "General Chemistry",
+    "topic": "Atomic structure",
+    "subtopic": "Ions",
+    "difficulty": "Foundational",
+    "highYield": false,
+    "answer": "chloride",
+    "acceptedAnswers": [
+      "chloride ion",
+      "Cl-",
+      "Cl⁻"
+    ],
+    "type": "typed",
+    "subject": "Typed Answer Examples"
+  }
+]

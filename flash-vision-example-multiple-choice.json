@@ -1,0 +1,95 @@
+[
+  {
+    "id": "flash-vision-example-mc-volume",
+    "question": "A sealed syringe holds an ideal gas at constant temperature. Its volume triples. What happens to its pressure?",
+    "explanation": "For this ideal gas, pressure times volume stays constant. Tripling the volume reduces pressure to one third.",
+    "chapter": "General Chemistry",
+    "topic": "Gas behavior",
+    "subtopic": "Pressure and volume",
+    "difficulty": "Foundational",
+    "highYield": false,
+    "options": [
+      {
+        "id": "third",
+        "text": "It falls to one third."
+      },
+      {
+        "id": "same",
+        "text": "It stays the same."
+      },
+      {
+        "id": "triple",
+        "text": "It triples."
+      },
+      {
+        "id": "nine",
+        "text": "It rises ninefold."
+      }
+    ],
+    "correctAnswerId": "third",
+    "type": "multiple-choice",
+    "subject": "Multiple Choice Examples"
+  },
+  {
+    "id": "flash-vision-example-mc-phase",
+    "question": "What happens to the water molecules when pure ice melts?",
+    "explanation": "Melting changes how the molecules are arranged and how freely they move. Each molecule keeps its two hydrogen atoms and one oxygen atom.",
+    "chapter": "General Chemistry",
+    "topic": "Matter",
+    "subtopic": "Changes of state",
+    "difficulty": "Foundational",
+    "highYield": false,
+    "options": [
+      {
+        "id": "intact",
+        "text": "They stay intact as H₂O molecules."
+      },
+      {
+        "id": "split",
+        "text": "They split into hydrogen and oxygen gases."
+      },
+      {
+        "id": "hydrogen",
+        "text": "Each gains a hydrogen atom."
+      },
+      {
+        "id": "oxygen",
+        "text": "Each loses its oxygen atom."
+      }
+    ],
+    "correctAnswerId": "intact",
+    "type": "multiple-choice",
+    "subject": "Multiple Choice Examples"
+  },
+  {
+    "id": "flash-vision-example-mc-concentration",
+    "question": "Which solution has the highest molarity? The volumes given are final solution volumes.",
+    "explanation": "Divide moles of solute by liters of solution. Dissolving 1 mol in a final volume of 0.5 L gives 2 mol/L, the highest concentration listed.",
+    "chapter": "General Chemistry",
+    "topic": "Solutions",
+    "subtopic": "Molarity",
+    "difficulty": "Foundational",
+    "highYield": false,
+    "options": [
+      {
+        "id": "one",
+        "text": "1 mol in 1 L"
+      },
+      {
+        "id": "two",
+        "text": "1 mol in 0.5 L"
+      },
+      {
+        "id": "half",
+        "text": "1 mol in 2 L"
+      },
+      {
+        "id": "quarter",
+        "text": "0.5 mol in 2 L"
+      }
+    ],
+    "correctAnswerId": "two",
+    "type": "multiple-choice",
+    "subject": "Multiple Choice Examples"
+  }
+]
