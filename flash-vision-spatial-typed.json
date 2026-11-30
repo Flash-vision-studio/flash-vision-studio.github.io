@@ -1,0 +1,64 @@
+[
+  {
+    "id": "vision-atomic-proton",
+    "type": "typed",
+    "question": "Which positively charged particle determines the atomic number of an element?",
+    "answer": "proton",
+    "explanation": "Each proton carries one positive charge. The number of protons is the atomic number.",
+    "subject": "Spatial Study Examples",
+    "chapter": "General Chemistry",
+    "topic": "Atomic structure",
+    "subtopic": "Particles and ions",
+    "difficulty": "Foundational",
+    "highYield": false
+  },
+  {
+    "id": "vision-atomic-electron",
+    "type": "multiple-choice",
+    "question": "When a neutral atom becomes a positive ion without changing elements, which particle has it lost?",
+    "options": [
+      {
+        "id": "p",
+        "text": "A proton"
+      },
+      {
+        "id": "e",
+        "text": "An electron"
+      },
+      {
+        "id": "n",
+        "text": "A neutron"
+      },
+      {
+        "id": "a",
+        "text": "An alpha particle"
+      }
+    ],
+    "correctAnswerId": "e",
+    "explanation": "Losing a negatively charged electron leaves more protons than electrons, giving the ion a net positive charge.",
+    "subject": "Spatial Study Examples",
+    "chapter": "General Chemistry",
+    "topic": "Atomic structure",
+    "subtopic": "Particles and ions",
+    "difficulty": "Foundational",
+    "highYield": false
+  },
+  {
+    "id": "vision-atomic-sodium-ion",
+    "type": "typed",
+    "question": "A neutral sodium atom loses one electron. Enter the name of the resulting ion or its elemental symbol with the charge.",
+    "answer": "sodium ion",
+    "acceptedAnswers": [
+      "Na+",
+      "Na⁺",
+      "sodium cation"
+    ],
+    "explanation": "Sodium keeps its 11 protons and now has 10 electrons. Its net charge is +1, written Na⁺.",
+    "subject": "Spatial Study Examples",
+    "chapter": "General Chemistry",
+    "topic": "Atomic structure",
+    "subtopic": "Particles and ions",
+    "difficulty": "Foundational",
+    "highYield": false
+  }
+]
